@@ -4,3 +4,4 @@
 - [2026-04-11T22:42:06Z] refactor: clean up unused imports
 - [2026-04-11T18:30:38Z] docs: improve inline documentation
 - [2026-04-11T12:23:38Z] chore: update dependencies to latest versions
+- [2026-04-11T16:39:52Z] chore: remove deprecated API calls
